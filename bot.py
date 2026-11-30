@@ -20,7 +20,7 @@ PORTALS_KEY = os.getenv("PORTALS_API_KEY", "").strip()
 API_URL = "https://portal-market.com/partners/market/actions/"
 CONFIG_URL = "https://portal-market.com/partners/market/config"
 
-POLL_SECONDS = 20
+POLL_SECONDS = 60
 DB_PATH = "gift_radar.sqlite3"
 
 logging.basicConfig(
