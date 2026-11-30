@@ -336,7 +336,7 @@ async def poll_loop(bot):
             except Exception:
                 log.exception("Polling error")
 
-            await asyncio.sleep(max(POLL_SECONDS, 15))
+            await asyncio.sleep(60)
 
 
 async def main():
